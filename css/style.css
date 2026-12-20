@@ -50,9 +50,9 @@ nav a:hover, .link-light:hover { text-decoration: underline; text-underline-offs
 .menu { display: none; padding: .6rem 1rem; border: 1px solid rgb(255 255 255 / .6); border-radius: .5rem; background: rgb(14 45 36 / .55); color: #fff; font: 600 1rem var(--font); cursor: pointer; }
 
 .hero { position: relative; display: flex; min-height: min(92svh, 56rem); overflow: hidden; }
-.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 65%; }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 50%; }
 /* Keeps white text readable over any photo */
-.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(9 38 33 / .5) 0%, rgb(9 38 33 / 0) 30%), linear-gradient(90deg, rgb(9 38 33 / .78) 0%, rgb(9 38 33 / .62) 45%, rgb(9 38 33 / 0) 82%); }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(9 38 33 / .5) 0%, rgb(9 38 33 / 0) 30%), linear-gradient(90deg, rgb(9 38 33 / .74) 0%, rgb(9 38 33 / .52) 45%, rgb(9 38 33 / 0) 72%); }
 .hero-text { position: relative; z-index: 2; padding-block: clamp(6.5rem, 14vh, 9rem) 14rem; }
 h1 { max-width: 10.5em; font-size: clamp(2.5rem, 5.4vw, 4.5rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.02; }
 .hero-text p { max-width: 33rem; margin-top: 1.4rem; font-size: clamp(1.1rem, 1.6vw, 1.25rem); }
@@ -117,6 +117,7 @@ dd a { text-underline-offset: .25em; }
 @media (max-width: 44rem) {
   .menu { display: block; }
   .hero::after { background: linear-gradient(180deg, rgb(9 38 33 / .75) 0%, rgb(9 38 33 / .62) 55%, rgb(9 38 33 / 0) 85%); }
+  .hero-img { object-position: 30% 50%; }
   .hero-text { padding-top: 6.5rem; }
   nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: .5rem 1.25rem; border-radius: .75rem; background: var(--paper); color: var(--ink); box-shadow: 0 12px 32px rgb(9 38 33 / .35); }
   nav.open { display: flex; }
