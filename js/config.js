@@ -3,5 +3,5 @@
 const CONTACT = {
   whatsapp: "",  // country code first, e.g. "+92 3XX XXXXXXX"
   facebook: "",  // full link, e.g. "https://www.facebook.com/..."
-  instagram: ""  // full link, e.g. "https://www.instagram.com/..."
+  instagram: "https://www.instagram.com/sunrisefarmschitral"  // full link, e.g. "https://www.instagram.com/..."
 };
